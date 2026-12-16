@@ -14,9 +14,10 @@ if (!token) {
   process.exit(0);
 }
 
+const config = JSON.parse(fs.readFileSync(path.join(here, "config.json"), "utf8"));
 const QUERY = `
-query {
-  viewer {
+query($login: String!) {
+  user(login: $login) {
     login
     name
     avatarUrl
@@ -54,7 +55,7 @@ async function main() {
       "Content-Type": "application/json",
       "User-Agent": "elouardighi-profile-cards"
     },
-    body: JSON.stringify({ query: QUERY })
+    body: JSON.stringify({ query: QUERY, variables: { login: config.username } })
   });
   if (!res.ok) {
     const body = await res.text();
@@ -64,7 +65,7 @@ async function main() {
   if (json.errors) {
     throw new Error("GitHub GraphQL errors: " + JSON.stringify(json.errors).slice(0, 400));
   }
-  const v = json.data.viewer;
+  const v = json.data.user;
   const cc = v.contributionsCollection;
   const calendar = [];
   for (const week of cc.contributionCalendar.weeks) {
