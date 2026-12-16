@@ -1,0 +1,74 @@
+{
+  "username": "elouardighi",
+  "shortName": "SAKSAKI",
+  "role": "Builder - AI writes the code, ideas are mine",
+  "location": "Mars",
+  "joined": "2019",
+  "theme": "blue",
+  "avatar": "profile/avatar.png",
+  "avatarMode": "direct",
+  "about": [
+    { "msg": "feat: send files anywhere by ID - no server (ID Share)", "date": "Dec 2026" },
+    { "msg": "chore: local AI studio with an OpenAI-compatible gateway", "date": "Nov 2026" },
+    { "msg": "feat: GGUF layer engine for partial-offload LLM serving", "date": "Oct 2026" },
+    { "msg": "init: joined GitHub - ideas from my brain only", "date": "Mar 2019" }
+  ],
+  "stack": [
+    { "name": "Rust", "icon": "rust" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Android", "icon": "android" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Gradle", "icon": "gradle" }
+  ],
+  "projects": [
+    {
+      "name": "id-share",
+      "url": "https://github.com/elouardighi/id-share",
+      "description": "Send files and folders by ID - anywhere in the world, no server. Windows, Android and Web.",
+      "language": "Rust",
+      "color": "#dea584",
+      "tags": ["iroh", "encrypted", "no server"]
+    },
+    {
+      "name": "local-ai-studio",
+      "url": "https://github.com/elouardighi/local-ai-studio",
+      "description": "Local AI studio: local model studio with OpenAI-compatible gateway (FastAPI + llama.cpp Vulkan).",
+      "language": "Python",
+      "color": "#3572A6",
+      "tags": ["llm", "fastapi", "local ai"]
+    },
+    {
+      "name": "gguf-layer-engine",
+      "url": "https://github.com/elouardighi/gguf-layer-engine",
+      "description": "Layered AI Studio - GGUF layer engine: llama.cpp partial-offload serving of meshllm layer packages.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "tags": ["llama.cpp", "websocket", "gguf"]
+    },
+    {
+      "name": "GameHub",
+      "url": "https://github.com/elouardighi/GameHub",
+      "description": "Discord-style gaming platform - real-time chat, voice/video, clans and quests. Next.js 16 + Socket.io.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "tags": ["next.js", "socket.io", "realtime"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/elouardighi", "icon": "github" },
+    { "label": "ID Share", "url": "https://elouardighi.github.io/id-share/", "icon": "web" },
+    { "label": "Web App", "url": "https://elouardighi.github.io/id-share/app.html", "icon": "app" },
+    { "label": "Downloads", "url": "https://github.com/elouardighi/id-share/releases", "icon": "download" }
+  ]
+}
