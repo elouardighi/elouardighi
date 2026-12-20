@@ -8,6 +8,7 @@
   "avatar": "profile/avatar.png",
   "avatarMode": "direct",
   "about": [
+    { "msg": "feat: SVG Studio - AI turns stories into animated SVG video", "date": "Dec 2026" },
     { "msg": "feat: send files anywhere by ID - no server (ID Share)", "date": "Dec 2026" },
     { "msg": "chore: local AI studio with an OpenAI-compatible gateway", "date": "Nov 2026" },
     { "msg": "feat: GGUF layer engine for partial-offload LLM serving", "date": "Oct 2026" },
@@ -63,6 +64,14 @@
       "language": "TypeScript",
       "color": "#3178c6",
       "tags": ["next.js", "socket.io", "realtime"]
+    },
+    {
+      "name": "svg-studio",
+      "url": "https://github.com/elouardighi/svg-studio",
+      "description": "AI animated SVG video platform - story engine, editable vector scenes, local/cloud models, MCP and rendering.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "tags": ["next.js", "fastapi", "svg", "ai"]
     }
   ],
   "links": [
